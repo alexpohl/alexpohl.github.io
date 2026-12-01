@@ -77,7 +77,7 @@ Past
 
 <h2>Research administration responsibilities</h2>
 
-- `2026–2030` Leader of one of the 2 working groups of CNRS "Réseau thématique" GeoMacro [link](https://geomacro.cnrs.fr/){:target="\_blank"}). 
+- `2026–2030` Leader of one of the 2 working groups of CNRS "Réseau thématique" GeoMacro ([link](https://geomacro.cnrs.fr/){:target="\_blank"}). 
 - `2026` Jury for a lecturer position at Université Bourgogne Europe, Dijon, France.
 - `2026` Jury member for the PhD defense of Justin Gérard, Université Catholique de Louvain, Louvain-la-Neuve, Belgium.
 - `2023` Member of the individual PhD monitoring committee of Diane Segalla, LSCE, France.
