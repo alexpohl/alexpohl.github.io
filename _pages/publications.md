@@ -24,7 +24,7 @@ __[49]__ Naar, J., Donnadieu, Y., __Pohl, A.__, Le Hir, G., Ladant, J.-B., Lunt,
 
 __[48]__ *Tetard, M., __*Pohl, A.__, *Okazaki, Y., *Ridgwell, A., *Ovsepyan, E., *Beaufort, L., 2026. Last glacial North Pacific oxygenation due to North Atlantic circulation changes. Nat. Geosci. https://doi.org/10.1038/s41561-026-02122-x. [[link](https://www.nature.com/articles/s41561-026-02122-x){:target="_blank"}]. \* authors contributed equally
 
-__[47]__ Herrero‐Gascón, G., García‐Comas, C., Bodin, T., Benton, M.J., Gurung, K., Mills, B., __Pohl, A.__, Cermeño, P., 2026. INDITEK ‐2.0: A Bayesian inverse modelling framework for mechanistic evolutionary processes. Methods Ecol Evol 2041–210x.70422. https://doi.org/10.1111/2041-210x.70422. [[link](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70422){:target="_blank"}].
+__[47]__ Herrero‐Gascón, G., García‐Comas, C., Bodin, T., Benton, M.J., Gurung, K., Mills, B., __Pohl, A.__, Cermeño, P., 2026. INDITEK ‐2.0: A Bayesian inverse modelling framework for mechanistic evolutionary processes. Methods Ecol Evol 17 (12), 3479-3493. https://doi.org/10.1111/2041-210x.70422. [[link](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70422){:target="_blank"}].
 
 
 __[46]__ Chen, W., Wu, Y., Kemp, D.B., Cui, Y., __Pohl, A.__, Ruebsam, W., Zheng, D., Li, C., 2026. Massive release of predominantly magmatic carbon drove an Early Jurassic hyperthermal. Nat Commun. doi:10.1038/s41467-026-77747-y. [[link](https://www.nature.com/articles/s41467-026-77747-y){:target="_blank"}].
