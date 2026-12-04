@@ -170,7 +170,7 @@ __[1]__ Mugnier J.-L., Godon C., Buoncristiani J.-F., Guillon H., Trouvé., __Po
 
 ## Posters in international meetings
 
-__[19**]__ Lin J., Vervoort P., Hülse D., __Pohl A.__, Greene S.E. Marine Organic Carbon Burial Impacts the Long-term Fate of Anthropogenic CO2 Emissions. Climate and impacts 2026, Paris, France.
+__[19]__ Lin J., Vervoort P., Hülse D., __Pohl A.__, Greene S.E. Marine Organic Carbon Burial Impacts the Long-term Fate of Anthropogenic CO2 Emissions. Climate and impacts 2026, Paris, France. [best poster award]
 
 __[18]__ Cermeño P, Herrero Gascón G., Garcìa-Comas C., Gurung K., Mills, B., __Pohl, A.__, Williams S. Interplay of plate tectonics and the velocity of climate change
 250Ma to present. 2026. Conference on Tectonic and Geomorphic Connections to Biodiversity, Congressi Stefano Franscini, Monte Verità, Switzerland.
