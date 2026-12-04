@@ -6,7 +6,7 @@ description: Updated list of oral presentations
 nav: true
 ---
 
-(**) Students supervised
+(**) Students/post-docs mentored
 
 <p>&nbsp;</p>
 
@@ -41,6 +41,8 @@ __[1]__ __Pohl A.__, Donnadieu Y., Le Hir G., Ladant J.B., Dumas C., Vandenbrouc
 <p>&nbsp;</p>
 
 ## Talks in international meetings
+
+__[61]__ *Gérard J, Lin J., Vadsaria T., __Pohl A.__ Timescale of marine reoxygenation modulated by continental configuration during the Phanerozoic. EGU 2027, Vienna, Austria.
 
 __[60]__ Prow-Fleischer A.N., Lu Z., Penn J.L., Deutsch C.A., Todes J., Blattler C., Day J.E., __Pohl A.__, Ridgwell A., Jenkyns H.G., Razionale D., Mucciarone D., Elrick M., Shen Y., Guthrie R. Temperature-dependent physiological traits link spatial trends in Late Devonian Kellwasser Event to climate cooling and deoxygenation. AGU 2026, San Francisco, CA, USA.
 
