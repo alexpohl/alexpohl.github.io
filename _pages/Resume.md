@@ -137,6 +137,7 @@ Journals
 <li>Global and Planetary Change</li>
 <li>Marine and Petroleum Geology</li>
 <li>Ecological Modeling</li>
+<li>Evolving Earth</li>
 <li>Sedimentary Geology</li>
 <li>Geoscientific Model Development</li>
 <li>Geophysical Research Letters</li>
